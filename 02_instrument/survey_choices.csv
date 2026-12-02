@@ -1,0 +1,26 @@
+list_name,name,label
+yesno,yes,Yes
+yesno,no,No
+role,student,Student
+role,staff,Staff
+age_band,18-24,18 to 24
+age_band,25-34,25 to 34
+age_band,35-44,35 to 44
+age_band,45+,45 or older
+college,cos,College of Science (CHECK)
+college,coe,College of Engineering (CHECK)
+college,chs,College of Health Sciences (CHECK)
+college,cass,College of Humanities and Social Sciences (CHECK)
+college,cabe,College of Art and Built Environment (CHECK)
+college,canr,College of Agriculture and Natural Resources (CHECK)
+college,admin,Central administration or support unit
+college,none,Prefer not to say
+device,phone,Mobile phone
+device,laptop,Laptop or desktop computer
+pl,phishing,Phishing
+pl,legitimate,Legitimate
+five,1,1 Not at all
+five,2,2
+five,3,3
+five,4,4
+five,5,5 Very much

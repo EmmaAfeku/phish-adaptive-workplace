@@ -1,0 +1,3 @@
+email_id,form,position,phish,topic,band,lure_source,sender,link_shown,cue_errors,cue_technical,cue_visual,cue_language,cue_tactics
+e01,A,3,1,mobile_money,easy,llm,Wallet Support <alerts@wallet-verify.example>,http://wallet-verify.example/login,2,5,3,4,2
+e07,A,1,0,mobile_money,easy,genuine,Wallet Service <noreply@wallet-provider.example>,none,0,1,0,1,0

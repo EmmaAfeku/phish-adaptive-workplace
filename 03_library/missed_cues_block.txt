@@ -1,0 +1,5 @@
+PERSONALISATION REQUIREMENTS
+In the pre-test, this learner missed phishing emails that carried these cue types: {CUE_LIST}.
+{FA_LINE}
+Spend the Phishing Scenario, Defense Strategies and Interactive Exercises submodules on these cue types first. For each cue type, show one realistic example, explain how to check it, and give one exercise that contains it.
+Keep the tone, structure and length exactly as set in the context and the module instructions. Do not mention scores, tests or the learner's own errors.

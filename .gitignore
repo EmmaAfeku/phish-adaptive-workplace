@@ -1,0 +1,22 @@
+# Private: never pushed
+00_admin/
+03_data/raw/
+03_data/clean/
+03_data/baseline/
+02_instrument/branded/
+02_instrument/expert_ratings.csv
+02_instrument/cue_counts.csv
+*consent*
+*.key
+.Renviron
+.env
+# Generated
+03_data/rehearsal/
+05_results/tables/REHEARSAL_*
+05_results/figures/REHEARSAL_*
+03_library/assembled/
+renv/library/
+.Rhistory
+.RData
+.Rproj.user/
+tests/profile_cases.csv

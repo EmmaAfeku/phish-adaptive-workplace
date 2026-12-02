@@ -1,0 +1,6 @@
+category,description
+errors,"spelling and grammar errors, and details that do not fit together"
+technical,"a sender address or domain that does not match the sender's name, and links or attachments that point somewhere unexpected"
+visual,"logos, branding, layout and security signs that look slightly wrong or are missing"
+language,"a generic greeting, urgency, threats, and requests for passwords, PINs or payment"
+tactics,"offers that are too good to be true, pressure from authority, and copies of a known office or process"
